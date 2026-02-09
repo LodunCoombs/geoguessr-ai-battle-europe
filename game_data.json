@@ -1,0 +1,402 @@
+[
+    {
+        "id": 0,
+        "image": "assets/orig_0.jpg",
+        "heatmap": "assets/heat_0.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.9288628697395325
+    },
+    {
+        "id": 1,
+        "image": "assets/orig_1.jpg",
+        "heatmap": "assets/heat_1.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9263153672218323
+    },
+    {
+        "id": 2,
+        "image": "assets/orig_2.jpg",
+        "heatmap": "assets/heat_2.jpg",
+        "actual": "france",
+        "ai_pred": "france",
+        "ai_conf": 0.8822879195213318
+    },
+    {
+        "id": 3,
+        "image": "assets/orig_3.jpg",
+        "heatmap": "assets/heat_3.jpg",
+        "actual": "norway",
+        "ai_pred": "poland",
+        "ai_conf": 0.25074946880340576
+    },
+    {
+        "id": 4,
+        "image": "assets/orig_4.jpg",
+        "heatmap": "assets/heat_4.jpg",
+        "actual": "germany",
+        "ai_pred": "germany",
+        "ai_conf": 0.8903704881668091
+    },
+    {
+        "id": 5,
+        "image": "assets/orig_5.jpg",
+        "heatmap": "assets/heat_5.jpg",
+        "actual": "germany",
+        "ai_pred": "romania",
+        "ai_conf": 0.5232909321784973
+    },
+    {
+        "id": 6,
+        "image": "assets/orig_6.jpg",
+        "heatmap": "assets/heat_6.jpg",
+        "actual": "russia",
+        "ai_pred": "russia",
+        "ai_conf": 0.5580511093139648
+    },
+    {
+        "id": 7,
+        "image": "assets/orig_7.jpg",
+        "heatmap": "assets/heat_7.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.9800108671188354
+    },
+    {
+        "id": 8,
+        "image": "assets/orig_8.jpg",
+        "heatmap": "assets/heat_8.jpg",
+        "actual": "germany",
+        "ai_pred": "germany",
+        "ai_conf": 0.9537778496742249
+    },
+    {
+        "id": 9,
+        "image": "assets/orig_9.jpg",
+        "heatmap": "assets/heat_9.jpg",
+        "actual": "russia",
+        "ai_pred": "poland",
+        "ai_conf": 0.573684573173523
+    },
+    {
+        "id": 10,
+        "image": "assets/orig_10.jpg",
+        "heatmap": "assets/heat_10.jpg",
+        "actual": "spain",
+        "ai_pred": "france",
+        "ai_conf": 0.9490659832954407
+    },
+    {
+        "id": 11,
+        "image": "assets/orig_11.jpg",
+        "heatmap": "assets/heat_11.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9382690787315369
+    },
+    {
+        "id": 12,
+        "image": "assets/orig_12.jpg",
+        "heatmap": "assets/heat_12.jpg",
+        "actual": "germany",
+        "ai_pred": "germany",
+        "ai_conf": 0.9595338702201843
+    },
+    {
+        "id": 13,
+        "image": "assets/orig_13.jpg",
+        "heatmap": "assets/heat_13.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.9382947087287903
+    },
+    {
+        "id": 14,
+        "image": "assets/orig_14.jpg",
+        "heatmap": "assets/heat_14.jpg",
+        "actual": "uk",
+        "ai_pred": "uk",
+        "ai_conf": 0.6504213809967041
+    },
+    {
+        "id": 15,
+        "image": "assets/orig_15.jpg",
+        "heatmap": "assets/heat_15.jpg",
+        "actual": "germany",
+        "ai_pred": "germany",
+        "ai_conf": 0.9390449523925781
+    },
+    {
+        "id": 16,
+        "image": "assets/orig_16.jpg",
+        "heatmap": "assets/heat_16.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9337663650512695
+    },
+    {
+        "id": 17,
+        "image": "assets/orig_17.jpg",
+        "heatmap": "assets/heat_17.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.9691349267959595
+    },
+    {
+        "id": 18,
+        "image": "assets/orig_18.jpg",
+        "heatmap": "assets/heat_18.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.856883704662323
+    },
+    {
+        "id": 19,
+        "image": "assets/orig_19.jpg",
+        "heatmap": "assets/heat_19.jpg",
+        "actual": "romania",
+        "ai_pred": "romania",
+        "ai_conf": 0.7536884546279907
+    },
+    {
+        "id": 20,
+        "image": "assets/orig_20.jpg",
+        "heatmap": "assets/heat_20.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9421383738517761
+    },
+    {
+        "id": 21,
+        "image": "assets/orig_21.jpg",
+        "heatmap": "assets/heat_21.jpg",
+        "actual": "russia",
+        "ai_pred": "russia",
+        "ai_conf": 0.901924729347229
+    },
+    {
+        "id": 22,
+        "image": "assets/orig_22.jpg",
+        "heatmap": "assets/heat_22.jpg",
+        "actual": "romania",
+        "ai_pred": "france",
+        "ai_conf": 0.6211945414543152
+    },
+    {
+        "id": 23,
+        "image": "assets/orig_23.jpg",
+        "heatmap": "assets/heat_23.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9442163705825806
+    },
+    {
+        "id": 24,
+        "image": "assets/orig_24.jpg",
+        "heatmap": "assets/heat_24.jpg",
+        "actual": "france",
+        "ai_pred": "uk",
+        "ai_conf": 0.8897888660430908
+    },
+    {
+        "id": 25,
+        "image": "assets/orig_25.jpg",
+        "heatmap": "assets/heat_25.jpg",
+        "actual": "uk",
+        "ai_pred": "uk",
+        "ai_conf": 0.9675843715667725
+    },
+    {
+        "id": 26,
+        "image": "assets/orig_26.jpg",
+        "heatmap": "assets/heat_26.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.9082818031311035
+    },
+    {
+        "id": 27,
+        "image": "assets/orig_27.jpg",
+        "heatmap": "assets/heat_27.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.6019430756568909
+    },
+    {
+        "id": 28,
+        "image": "assets/orig_28.jpg",
+        "heatmap": "assets/heat_28.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.508391261100769
+    },
+    {
+        "id": 29,
+        "image": "assets/orig_29.jpg",
+        "heatmap": "assets/heat_29.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.8834556937217712
+    },
+    {
+        "id": 30,
+        "image": "assets/orig_30.jpg",
+        "heatmap": "assets/heat_30.jpg",
+        "actual": "greece",
+        "ai_pred": "greece",
+        "ai_conf": 0.9558870792388916
+    },
+    {
+        "id": 31,
+        "image": "assets/orig_31.jpg",
+        "heatmap": "assets/heat_31.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.9263562560081482
+    },
+    {
+        "id": 32,
+        "image": "assets/orig_32.jpg",
+        "heatmap": "assets/heat_32.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.9656695127487183
+    },
+    {
+        "id": 33,
+        "image": "assets/orig_33.jpg",
+        "heatmap": "assets/heat_33.jpg",
+        "actual": "france",
+        "ai_pred": "france",
+        "ai_conf": 0.9298833608627319
+    },
+    {
+        "id": 34,
+        "image": "assets/orig_34.jpg",
+        "heatmap": "assets/heat_34.jpg",
+        "actual": "romania",
+        "ai_pred": "romania",
+        "ai_conf": 0.3188963830471039
+    },
+    {
+        "id": 35,
+        "image": "assets/orig_35.jpg",
+        "heatmap": "assets/heat_35.jpg",
+        "actual": "france",
+        "ai_pred": "france",
+        "ai_conf": 0.5720493793487549
+    },
+    {
+        "id": 36,
+        "image": "assets/orig_36.jpg",
+        "heatmap": "assets/heat_36.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9300442934036255
+    },
+    {
+        "id": 37,
+        "image": "assets/orig_37.jpg",
+        "heatmap": "assets/heat_37.jpg",
+        "actual": "germany",
+        "ai_pred": "germany",
+        "ai_conf": 0.9698854088783264
+    },
+    {
+        "id": 38,
+        "image": "assets/orig_38.jpg",
+        "heatmap": "assets/heat_38.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.6367424130439758
+    },
+    {
+        "id": 39,
+        "image": "assets/orig_39.jpg",
+        "heatmap": "assets/heat_39.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.9636994004249573
+    },
+    {
+        "id": 40,
+        "image": "assets/orig_40.jpg",
+        "heatmap": "assets/heat_40.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.9411336779594421
+    },
+    {
+        "id": 41,
+        "image": "assets/orig_41.jpg",
+        "heatmap": "assets/heat_41.jpg",
+        "actual": "poland",
+        "ai_pred": "poland",
+        "ai_conf": 0.44267311692237854
+    },
+    {
+        "id": 42,
+        "image": "assets/orig_42.jpg",
+        "heatmap": "assets/heat_42.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.6565520763397217
+    },
+    {
+        "id": 43,
+        "image": "assets/orig_43.jpg",
+        "heatmap": "assets/heat_43.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.9561722278594971
+    },
+    {
+        "id": 44,
+        "image": "assets/orig_44.jpg",
+        "heatmap": "assets/heat_44.jpg",
+        "actual": "spain",
+        "ai_pred": "spain",
+        "ai_conf": 0.932026207447052
+    },
+    {
+        "id": 45,
+        "image": "assets/orig_45.jpg",
+        "heatmap": "assets/heat_45.jpg",
+        "actual": "greece",
+        "ai_pred": "greece",
+        "ai_conf": 0.6219100952148438
+    },
+    {
+        "id": 46,
+        "image": "assets/orig_46.jpg",
+        "heatmap": "assets/heat_46.jpg",
+        "actual": "greece",
+        "ai_pred": "greece",
+        "ai_conf": 0.6370531916618347
+    },
+    {
+        "id": 47,
+        "image": "assets/orig_47.jpg",
+        "heatmap": "assets/heat_47.jpg",
+        "actual": "russia",
+        "ai_pred": "russia",
+        "ai_conf": 0.6119232773780823
+    },
+    {
+        "id": 48,
+        "image": "assets/orig_48.jpg",
+        "heatmap": "assets/heat_48.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.975784182548523
+    },
+    {
+        "id": 49,
+        "image": "assets/orig_49.jpg",
+        "heatmap": "assets/heat_49.jpg",
+        "actual": "norway",
+        "ai_pred": "norway",
+        "ai_conf": 0.9469680190086365
+    }
+]
