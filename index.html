@@ -343,13 +343,13 @@
                     <div class="score-label">Confidence: <span id="ai-conf-val">0%</span></div>
                 </div>
             </div>
-            <button class="next-btn" onclick="nextRound()">Next Batch</button>
+            <button class="next-btn" onclick="nextRound()">Next Round</button>
         </div>
     </main>
 
     <!-- Start Screen -->
     <div class="overlay-screen" id="start-screen">
-        <h1 class="hero-title">BEAT<br>DINOv3</h1>
+        <h1 class="hero-title">BEAT THE AI</h1>
         <p style="color: #64748b; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 3rem;">Streetview Guessing: Europe</p>
         <button class="start-btn" onclick="startGame()">Start</button>
     </div>
@@ -463,7 +463,7 @@
             
             const userCorrect = (guess.toLowerCase() === actual);
             const userStatus = document.getElementById('user-status');
-            userStatus.textContent = userCorrect ? "SYSTEM_MATCH" : "MISMATCH";
+            userStatus.textContent = userCorrect ? "CORRECT" : "INCORRECT";
             userStatus.style.color = userCorrect ? "var(--emerald)" : "var(--rose)";
             if (userCorrect) userScore++;
 
@@ -504,7 +504,7 @@
             
             const verdict = document.getElementById('final-verdict');
             if (userScore > aiScore) {
-                verdict.textContent = "USER WIN";
+                verdict.textContent = "HUMAN WIN";
                 verdict.style.color = "var(--emerald)";
             } else if (userScore < aiScore) {
                 verdict.textContent = "AI DOMINANCE";
